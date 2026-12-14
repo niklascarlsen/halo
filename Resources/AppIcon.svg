@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="100 100 824 824">
+<defs>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2F45"/><stop offset="1" stop-color="#12141F"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0.55" stop-color="#FFB45C" stop-opacity="0.55"/><stop offset="1" stop-color="#FFB45C" stop-opacity="0"/></radialGradient>
+<linearGradient id="focus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3B8"/><stop offset="1" stop-color="#F5A65B"/></linearGradient>
+</defs>
+<g id="scene">
+<rect x="100" y="100" width="824" height="824" fill="url(#night)"/>
+</g>
+<g id="back">
+<rect x="170" y="360" width="200" height="300" rx="34" fill="#FFFFFF" fill-opacity="0.12"/>
+<rect x="654" y="360" width="200" height="300" rx="34" fill="#FFFFFF" fill-opacity="0.12"/>
+</g>
+<g id="front">
+<ellipse cx="512" cy="512" rx="250" ry="290" fill="url(#glow)"/>
+</g>
+<g id="content">
+<rect x="382" y="322" width="260" height="380" rx="42" fill="url(#focus)"/>
+<path d="M 382 364 A 42 42 0 0 1 424 322 H 600 A 42 42 0 0 1 642 364 V 378 H 382 Z" fill="#FFFFFF" fill-opacity="0.35"/>
+</g>
+</svg>

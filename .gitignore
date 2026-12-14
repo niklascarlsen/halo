@@ -1,0 +1,8 @@
+.build/
+build/
+.swiftpm/
+.index-build/
+.DS_Store
+*.xcodeproj/
+TODO.md
+buildServer.json
