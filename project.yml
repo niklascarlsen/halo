@@ -37,6 +37,11 @@ targets:
     dependencies:
       - package: HaloCore
       - package: Sparkle
+    # A shared scheme that also builds HaloCore's tests, so the editor's build server
+    # (buildServer.json) gets their compiler flags.
+    scheme:
+      testTargets:
+        - package: HaloCore/HaloCoreTests
     info:
       path: build/Info.plist
       properties:
